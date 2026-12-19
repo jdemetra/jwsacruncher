@@ -50,7 +50,7 @@
 
         <project.x.mainClass>ec.jwsacruncher.App</project.x.mainClass>
         <java.bundled.version>jdk-21.0.9+10</java.bundled.version>
-        <heylogs.version>0.19.1</heylogs.version>
+        <heylogs.version>0.20.0</heylogs.version>
     </properties>
 
     <dependencyManagement>
